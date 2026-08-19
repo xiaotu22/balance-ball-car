@@ -1,0 +1,20 @@
+# Keil MDK 构建产物
+mdk/Listings/
+mdk/Objects/
+*.o
+*.d
+*.crf
+*.axf
+*.hex
+*.lnp
+*.map
+*.htm
+*.build_log.htm
+*.log
+
+# 逐飞库（版权原因不分发，由使用者自行获取）
+libraries/
+
+# 系统垃圾
+Thumbs.db
+.DS_Store
